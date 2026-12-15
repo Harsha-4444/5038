@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html> <head> <title>Student Registration Form</title>
+
+<style>
+    body {
+        font-family: Arial;
+        background-color: lightblue;
+    }
+
+    .container {
+        width: 400px;
+        background-color: white;
+        margin: 30px auto;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    h2 {
+        text-align: center;
+        color: blue;
+    }
+
+    h3 {
+        color: darkblue;
+    }
+
+    label {
+        display: block;
+        margin-top: 12px;
+        font-weight: bold;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        box-sizing: border-box;
+    }
+
+    .gender input {
+        width: auto;
+    }
+
+    .gender label {
+        display: inline;
+        font-weight: normal;
+        margin-right: 10px;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        background-color: blue;
+        color: white;
+        border: none;
+        margin-top: 20px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: darkblue;
+    }
+</style>
+
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>STUDENT REGISTRATION</h2>
+
+<h3>PERSONAL DETAILS</h3>
+
+<form>
+
+    <label>Full Name</label>
+    <input type="text" placeholder="Enter your full name" required>
+
+    <label>Email</label>
+    <input type="email" placeholder="Enter your email" required>
+
+    <label>Phone Number</label>
+    <input type="tel" placeholder="Enter phone number"
+    pattern="[0-9]{10}" required>
+
+    <label>Date of Birth</label>
+    <input type="date" required>
+
+    <label>Password</label>
+    <input type="password" placeholder="Enter password" required>
+
+    <label>Confirm Password</label>
+    <input type="password" placeholder="Confirm password" required>
+
+    <label>Gender</label>
+
+    <div class="gender">
+
+        <input type="radio" name="gender" required> 
+        <label>Male</label>
+
+        <input type="radio" name="gender">
+        <label>Female</label>
+
+        <input type="radio" name="gender">
+        <label>Other</label>
+
+    </div>
+
+    <label>Select Course</label>
+
+    <select required>
+        <option value="">-- Select Course --</option>
+        <option>BCA</option>
+        <option>B.Sc</option>
+        <option>B.Com</option>
+        <option>BA</option>
+        <option>B.Tech</option>
+        <option>MCA</option>
+    </select>
+
+    <label>Upload Profile Photo</label>
+
+    <input type="file" accept="image/*" required>
+
+    <button type="submit">SUBMIT</button>
+
+</form>
+
+
+</div>
+
+</body> </html>
