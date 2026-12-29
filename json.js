@@ -44,14 +44,28 @@ let employees = [
 // console.log(newEmployee);
 
 
-// const index=employees.findIndex((employee)=>
-// {
-//     return employee.experience==1;
-// });
-// console.log(index);
-
-const index1=employees.findLastIndex((employee)=>
+const index=employees.findIndex((employee)=>
 {
     return employee.experience==1;
 });
-console.log(index1);
+console.log(index);
+
+// const index1=employees.findLastIndex((employee)=>
+// {
+//     return employee.experience==1;
+// });
+// console.log(index1);
+
+res=[];
+const f=employees.forEach((employee)=>
+{
+    if(employee.experience>2){
+        res.push(
+            {
+                name:employee.name,
+                salary:employee.salary
+            }
+        )
+    }
+});
+console.log(res);
